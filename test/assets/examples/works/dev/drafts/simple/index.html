@@ -1,0 +1,113 @@
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+/* Header */
+.header {
+  padding: 20px;
+  text-align: center;
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Main content */
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Product image */
+.product-image {
+  float: left;
+  width: 50%;
+}
+
+/* Product details */
+.product-details {
+  float: right;
+  width: 50%;
+  padding: 20px;
+}
+
+/* Product name */
+.product-name {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Product price */
+.product-price {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Product description */
+.product-description {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* Product button */
+.product-button {
+  display: block;
+  width: 200px;
+  height: 50px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  line-height: 50px;
+  margin: 0 auto;
+}
+
+/* Clear floats */
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <h1>Test Your Product</h1>
+  <p>A simple landing page to test your product idea.</p>
+</div>
+
+<!-- Main content -->
+<div class="main">
+  <div class="clearfix">
+    <!-- Product image -->
+    <div class="product-image">
+      <img src="product.jpg" alt="Product" width="100%">
+    </div>
+    <!-- Product details -->
+    <div class="product-details">
+      <h2 class="product-name">Awesome Product</h2>
+      <p class="product-price">$99.99</p>
+      <p class="product-description">This is an awesome product that will solve your problems and make you happy.</p>
+      <a href="#" class="product-button">Buy Now</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
+```

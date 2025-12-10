@@ -1,0 +1,20 @@
+<?php
+
+if($_POST["message"]) {
+
+mail("lonn@ljholiday.com", "Here is the subject line",
+
+$_POST["insert your message here"]. "From: info@swankraft.com");
+
+}
+
+?>
+
+<form method="post" 
+
+action="form.php">
+
+<textarea name="message"></textarea>
+
+<input type="submit"></form>"
+

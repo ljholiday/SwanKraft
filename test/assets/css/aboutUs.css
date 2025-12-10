@@ -1,0 +1,21 @@
+.aboutUs {
+    background-color: #016699;
+    color: white;
+}
+
+.aboutUs-left {
+    flex-basis: 50%;
+}
+
+.aboutUs-right {
+    flex-basis: 30%;
+}
+
+.aboutUs .card {
+    padding: 3rem 8rem;
+    color: #222;
+    background-color: #DCDCDC;
+    margin: 1.6rem;
+    text-align: center;
+}
+

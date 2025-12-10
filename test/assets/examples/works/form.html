@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact form</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="header">
+  <img src="img/swanKraftLogo-1068x810.png" alt="logo" />
+  <h1>Unfurl Your Dreams: Introducing the Swan Dinghy</h1>
+</div>
+</header>
+
+
+    <div class="container">
+        <h1>Contact Me</h1>
+        <p>Send me a note and I will keep you informed.</p>
+
+        <form action="mail.php" method="POST">
+
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name">
+<br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email">
+
+<br>
+            <label for="subject">Subject:</label>
+            <input type="text" name="subject" id="subject">
+
+<br>
+            <label for="message">Message</label>
+            <textarea name="message" cols="30" rows="10"></textarea>
+            <input type="submit" value="Send">
+
+        </form>
+    </div>
+</body>
+</html>
+
+

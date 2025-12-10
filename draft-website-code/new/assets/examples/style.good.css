@@ -1,0 +1,49 @@
+header {
+/*  background-color: #3498db; /* Blue header */
+  background-color: #006699; /* Blue header */
+  color: white; /* White text */
+  padding: 20px; /* Add some padding */
+  text-align: center; /* Center the text */
+}
+
+body {
+  background-color: #faf5ee; /* Light background */
+  /* text-indent: 10%;  Indent all text by 10% */
+}
+
+.indented-text {
+  margin-left: 20px;
+}
+
+li   {
+  text-indent: 0%;
+}
+
+.hero {
+  margin-left: 8%;
+}
+
+.features {
+  margin-left: 8%;
+}
+
+.benefits {
+  margin-left: 8%;
+}
+
+.offer {
+  margin-left: 8%;
+}
+
+.testimonials {
+  margin-left: 8%;
+}
+
+.call-to-action {
+  margin-left: 8%;
+}
+
+.form{
+  margin-left: 8%;
+}
+

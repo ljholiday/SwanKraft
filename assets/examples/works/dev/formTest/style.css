@@ -1,0 +1,55 @@
+header {
+/*  background-color: #3498db; /* Blue header */
+  background-color: #006699; /* Blue header */
+  color: white; /* White text */
+  padding: 20px; /* Add some padding */
+  text-align: center; /* Center the text */
+}
+
+body {
+  background-color: #faf5ee; /* Light background */
+  /* text-indent: 10%;  Indent all text by 10% */
+}
+
+
+
+
+hero {
+  position: relative;
+  width: 40%;
+  text-align: right;
+}
+
+img{
+    width: 30%;
+    position: absolute;
+    left: 10%;
+    text-align: right;
+    margin-right: 30px;
+}
+
+/* Form Stuff */
+/* Form Stuff */
+/* Form Stuff */
+
+form {
+  position: relative;
+  width: 40%;
+  text-align: right;
+}
+
+label {
+
+  width: 30%;
+  position: absolute;
+  left: 10%;
+  text-align: right;
+  margin-right: 30px;
+}
+
+input[type=submit] {
+  position: absolute;
+  left: 30%;
+  background-color: #9AE5F8;
+}
+

@@ -1,0 +1,154 @@
+header {
+/*  background-color: #3498db; /* Blue header */
+  background-color: #006699; /* Blue header */
+  color: white; /* White text */
+  padding: 20px; /* Add some padding */
+  text-align: center; /* Center the text */
+}
+
+body {
+  background-color: #faf5ee; /* Light background */
+  /* text-indent: 10%;  Indent all text by 10% */
+}
+
+
+/* from https://github.com/iamsofiullah/simple-php-contact-form */
+/* from https://github.com/iamsofiullah/simple-php-contact-form */
+/* from https://github.com/iamsofiullah/simple-php-contact-form */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+/*    background: #1b1c1e; */
+    text-align: center;
+    
+}
+
+header {
+  color: white !important;
+}
+
+.header img {
+  float: left;
+  width: 100px;
+  height: 100px;
+  background: #555;
+}
+
+.header h1 {
+  position: relative;
+  top: 18px;
+  left: 10px;
+}
+
+img {
+  width:20%; 
+  margin-top:2%;
+  color: green;
+}
+
+h1 {
+    font-family: 'Playfair Display',
+        serif;
+    font-size: 2em;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+
+h2 {
+    font-family: 'Playfair Display',
+        serif;
+    font-size: 2em;
+    color: #545C5B;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+
+p {
+    color: #545C5B;
+}
+
+p,
+input,
+textarea,
+label {
+    font-family: 'Poppins',
+        sans-serif;
+}
+
+.container {
+    /* max-width: 1320px; */
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 5%;
+}
+
+form {
+    /*max-width: 500px;*/
+    max-width: 50%;
+    margin: 0 auto;
+    text-align: left;
+    padding: 20px 0;
+}
+
+input,
+textarea,
+label {
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    color: #828282;
+}
+
+input,
+textarea {
+    background-color: transparent;
+    border: 0;
+    border-bottom: 2px solid #828282;
+}
+
+input[type=submit] {
+    background-color: #545557;
+    padding: 15px 0;
+    color: white;
+    font-size: 18px;
+    border-bottom: none;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+input[type=submit]:hover {
+    background: #FFF;
+    color: #1b1c1e;
+}
+
+input,
+textarea {
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 1px solid #828282;
+}
+
+a {
+    color: #828282;
+    font-style: italic;
+}
+
+a:hover {
+    color: #fff;
+}
+
+
+/* end from https://github.com/iamsofiullah/simple-php-contact-form */
+/* end from https://github.com/iamsofiullah/simple-php-contact-form */
+/* end from https://github.com/iamsofiullah/simple-php-contact-form */

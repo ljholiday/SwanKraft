@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+<link rel="stylesheet" href="assets/css/style.css"> 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+<header class="header">
+  <div class="logo">
+    <a href="https://swankraft.com"><img alt="logo" src="assets/img/logo.png"></a>
+  </div>
+  <nav>
+    <ul>
+    <li><a href="https://swankraft.com">Home</a></li>
+    <li><a href="form.html" class="contact-button">Reserve</a></li>
+  </ul>
+
+  </nav>
+</header>
+
+
+<main>  
+  <div class="content-right">
+        <h1>Contact Me</h1>
+        <H2>Send me a note and I will keep you informed.</h2>
+
+        <form action="mail.php" method="POST">
+
+            <input type="text" name="name" id="name" placeholder="Name">
+            
+            <input type="email" name="email" id="email" placeholder="Email">
+
+            <input type="text" name="subject" id="subject" placeholder="Subject">
+
+            <textarea name="message" cols="30" rows="10" placeholder="Enter your message"></textarea>
+            
+            <input type="submit" value="Send" class="button">
+
+        </form>
+    </div>
+     <div class="content-left">
+      <img class="hero-img" src="assets/img/swan-dinghy.jpg" alt="Swan Dinghy image"> 
+  </div>
+</main>
+  
+</body>
+</html>
+
+

@@ -1,0 +1,104 @@
+header {
+/*  background-color: #3498db; /* Blue header */
+  background-color: #006699; /* Blue header */
+  color: white; /* White text */
+  padding: 20px; /* Add some padding */
+  text-align: center; /* Center the text */
+}
+
+body {
+  background-color: #faf5ee; /* Light background */
+  /* text-indent: 10%;  Indent all text by 10% */
+}
+
+
+
+
+
+
+/* Form Stuff */
+/* Form Stuff */
+/* Form Stuff */
+.form {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.label,
+.input {
+  /* In order to define widths */
+  display: inline-block;
+}
+
+.label {
+  width: 30%;
+  /* Positions the label text beside the input */
+  text-align: right;
+}
+
+.label+.input {
+  width: 30%;
+  /* Large margin-right to force the next element to the new-line
+           and margin-left to create a gutter between the label and input */
+  margin: 0 30% 0 4%;
+}
+
+
+/* Only the submit button is matched by this selector,
+       but to be sure you could use an id or class for that button */
+
+input+input {
+  float: right;
+}
+/* End of form stuff */
+/* End of form stuff */
+/* End of form stuff */
+
+
+
+
+
+.indented-text {
+  margin-left: 20px;
+}
+
+li   {
+  text-indent: 0%;
+}
+
+.hero {
+  margin-left: 8%;
+}
+
+.features {
+  margin-left: 8%;
+}
+
+.benefits {
+  margin-left: 8%;
+}
+
+.offer {
+  margin-left: 8%;
+}
+
+.testimonials {
+  margin-left: 8%;
+}
+
+.call-to-action {
+  margin-left: 8%;
+}
+
+.form{
+  margin-left: 8%;
+}
+
+.formField {
+  text-indent: 20%;
+}
+
+.formLabel {
+  width: 30%;
+  text-align: right;
+}

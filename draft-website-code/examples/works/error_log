@@ -1,0 +1,37 @@
+[16-Feb-2024 02:28:25 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ljholida/public_html/swankraft/form.php on line 6
+[16-Feb-2024 02:33:40 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ljholida/public_html/swankraft/form.php on line 3
+[16-Feb-2024 02:36:16 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ljholida/public_html/swankraft/form.php on line 3
+[16-Feb-2024 02:46:38 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 3
+[16-Feb-2024 02:48:10 UTC] PHP Warning:  Undefined array key "insert your message here" in /home/ljholida/public_html/swankraft/form.php on line 7
+[16-Feb-2024 05:03:38 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 3
+[16-Feb-2024 06:46:25 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 3
+[16-Feb-2024 07:06:59 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 3
+[16-Feb-2024 07:16:21 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 3
+[16-Feb-2024 07:16:56 UTC] PHP Warning:  Undefined array key "insert your message here" in /home/ljholida/public_html/swankraft/form.php on line 7
+[17-Feb-2024 00:39:43 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 20
+[17-Feb-2024 00:39:54 UTC] PHP Warning:  Undefined array key "insert your message here" in /home/ljholida/public_html/swankraft/form.php on line 22
+[17-Feb-2024 00:43:24 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:44:11 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:45:06 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:45:46 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:49:33 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:51:21 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:51:49 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:52:47 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:55:13 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:58:38 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 00:59:21 UTC] PHP Warning:  Undefined array key "insert your message here" in /home/ljholida/public_html/swankraft/form.php on line 29
+[17-Feb-2024 01:02:24 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 01:04:08 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 01:09:17 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 01:26:26 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 01:26:32 UTC] PHP Warning:  Undefined array key "insert your message here" in /home/ljholida/public_html/swankraft/form.php on line 29
+[17-Feb-2024 02:18:58 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 02:26:14 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 02:28:20 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 02:28:23 UTC] PHP Warning:  Undefined array key "message" in /home/ljholida/public_html/swankraft/form.php on line 27
+[17-Feb-2024 02:47:31 UTC] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home/ljholida/public_html/swankraft/send-email.php on line 8
+[17-Feb-2024 02:47:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ljholida/public_html/swankraft/send-email.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/ljholida/public_html/swankraft/send-email.php on line 8

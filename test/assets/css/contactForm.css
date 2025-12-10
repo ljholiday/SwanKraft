@@ -1,0 +1,71 @@
+/* Contact Form */
+
+form {
+    margin: 2.4rem 0;
+}
+
+input {
+    font-size: 1.8rem;
+}
+
+input[type=text],
+input[type=email] {
+    width: 50%;
+    padding: 12px 20px;
+    margin: 1.2rem 0;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+}
+
+input[type=submit] {
+    width: 50%;
+    background-color: #006699;
+    color: #fff;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+input::placeholder,
+textarea::placeholder {
+    font-size: 1.8rem;
+    color: #000;
+}
+
+/*
+.contact .row {
+    justify-content: center;
+}
+*/
+.contact-us  {
+	text-align: center;
+}
+
+.contact form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact form input {
+    width: 50%;
+}
+
+.contact textarea {
+    width: 50%;
+    height: 150px;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+    font-size: 1.8rem;
+    resize: none;
+    color: #000;
+    margin: 1.2rem 0;
+    font-family: "Poppins", sans-serif;
+}
+

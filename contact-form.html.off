@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PLK72VD4');</script>
+<!-- End Google Tag Manager -->
+
+<!--  Tweeter Stuff -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:creator" content="@lonnholiday" />
+<meta name="twitter:site" content="@lonnholiday" />
+<meta name="twitter:domain" content="swankraft.com" />
+<meta name="twitter:title"
+	content="Introducing the SwanKraft Swan Tender: Elegance Meets Performance" />
+<meta name="twitter:description"
+	content="Experience the beauty and grace of the SwanKraft Yacht Tender. This unique, swan-shaped boat combines classic design with modern functionality, perfect for exploring calm waters in style. Learn more at https://swankraft.com" />
+<meta name="twitter:image"
+	content="https://swankraft.com/assets/images/swan-dinghy.jpg" />
+<meta name="twitter:image:width" content="1024" />
+<meta name="twitter:image:height" content="1024" />
+<meta name="twitter:image:type" content="image/jpeg" />
+
+<!-- Facebook Stuff -->
+<meta property="og:title"
+	content="Introducing the SwanKraft Yacht Tender: Elegance Meets Performance" />
+<meta property="og:image"
+	content="https://swankraft.com/assets/images/swan-dinghy.jpg" />
+<meta property="og:url" content="https://swankraft.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:description"
+	content="Experience the beauty and grace of the SwanKraft Yacht Tender. This unique, swan-shaped boat combines classic design with modern functionality, perfect for exploring calm waters in style. Learn more at https://swankraft.com" />
+<meta property="fb:app_id" content="1331315044206071" />
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>SwanKraft</title>
+
+</head>
+
+<body>
+
+	<!-- Google Tag Manager (noscript) -->
+	<noscript>
+		<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PLK72VD4"
+			height="0" width="0" style="display: none; visibility: hidden"></iframe>
+	</noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+<!-- Logo -->
+	<header>
+		<nav>
+			<div class="logo">
+				<a href="https://swankraft.com"><img
+					src="assets/images/logo.png"></a>
+			</div>
+
+<!-- EndLogo -->
+<!-- Menu -->
+			<ul>
+				<li><a href="https://swankraft.com">Home</a></li>
+
+				<li><a href="contact-form.html">Contact</a></li>
+			</ul>
+			<box-icon name='menu' color="#faf5ee" size="lg" id="menu"></box-icon>
+		</nav>
+<!-- End Menu -->
+
+
+
+
+		<!-- Contact -->
+
+		<section class="contact">
+				<div class="contact-us">
+					<h1>Contact Us</h1>
+				</div>
+			<div class="contact-form">
+
+				<div class="row">
+
+					<form action="mail.php" method="POST">
+
+						<input type="email" name="email" id="email" placeholder="Enter your email" required> 
+<!--
+						<input type="text" name="name" id="name" placeholder="Enter your name"> 
+						<input type="text" name="subject" id="subject" placeholder="Subject">
+						<textarea name="message" placeholder="Enter your message"></textarea>
+-->
+						<input type="submit" value="Send" class="button">
+
+					</form>
+
+				</div>
+			</div>
+		</section>
+	</header>
+
+	<!-- End Contact -->
+
+
+	<!-- Footer -->
+
+	<footer>
+		<p>© =LJHoliday= 2024</p>
+
+	</footer>
+
+	<!-- End Footer -->
+	<!-- Scripts -->
+
+	<!-- Get rid of this if I don't use any of these icons. -->
+	<script src="https://unpkg.com/boxicons@latest/dist/boxicons.js"></script>
+
+	<script src="app.js"></script>
+
+	<!-- End Scripts -->
+
+</body>
+</html>

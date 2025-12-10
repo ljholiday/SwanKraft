@@ -1,0 +1,820 @@
+
+Index.html:
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>SwanKraft</title>
+    
+
+<!-- Google Tag Manager -->
+<script type="text/javascript">
+	(function(w, d, s, l, i) {
+		w[l] = w[l] || [];
+		w[l].push({
+			'gtm.start' : new Date().getTime(),
+			event : 'gtm.js'
+		});
+		var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l='
+				+ l
+				: '';
+		j.async = true;
+		j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+		f.parentNode.insertBefore(j, f);
+	})(window, document, 'script', 'dataLayer', 'GTM-PLK72VD4');
+</script>
+<!-- End Google Tag Manager -->
+
+<!--  Tweeter Stuff -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:creator" content="@lonnholiday" />
+<meta name="twitter:site" content="@lonnholiday" />
+<meta name="twitter:domain" content="swankraft.com" />
+<meta name="twitter:title"
+	content="Introducing the SwanKraft Swan Tender: Elegance Meets Performance" />
+<meta name="twitter:description"
+	content="Experience the beauty and grace of the SwanKraft Yacht Tender. This unique, swan-shaped boat combines classic design with modern functionality, perfect for exploring calm waters in style. Learn more at https://swankraft.com" />
+<meta name="twitter:image"
+	content="https://swankraft.com/assets/images/swan-dinghy.jpg?test-1" />
+<meta name="twitter:image:width" content="1024" />
+<meta name="twitter:image:height" content="1024" />
+<meta name="twitter:image:type" content="image/jpeg" />
+
+<!-- Facebook Stuff -->
+<meta property="og:title"
+	content="Introducing the SwanKraft Yacht Tender: Elegance Meets Performance" />
+<meta property="og:image"
+	content="https://swankraft.com/assets/images/swan-dinghy.jpg" />
+<meta property="og:url" content="https://swankraft.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:description"
+	content="Experience the beauty and grace of the SwanKraft Yacht Tender. This unique, swan-shaped boat combines classic design with modern functionality, perfect for exploring calm waters in style. Learn more at https://swankraft.com" />
+<meta property="fb:app_id" content="1331315044206071" />
+
+<!-- Basics -->
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+
+    <header>
+
+		<nav>
+			<div class="logo">
+				<a href="https://swankraft.com"><img
+					src="assets/images/logo.png" alt=""></a>
+			</div>
+			<ul>
+				<li><a href="http://swankraft.com">Home</a></li>
+
+				<li><a href="contact-form.html">Contact</a></li>
+			</ul>
+			<box-icon name='menu' color="#faf5ee" size="lg" id="menu"></box-icon>
+		</nav>
+
+
+		<div class="header-content">
+			<h1>Unfurl Your Dreams: Introducing the Swan Dinghy</h1>
+			<p>Whimsical Victorian inspired design</p>
+			<p>Bombproof rotomolded PVC construction</p>
+			<p>All our boats are electric jet drive</p>
+			<p>Work boat grade docking hardware</p>
+			<p>Unsinkable double hull</p>
+			<a href="contact-form.html" class="button">Get Updates</a>
+
+		</div>
+
+
+    </header>
+
+
+
+<!-- The Boats -->
+    <section class="the-boats">
+        <div class="row">
+
+            <div class="the-boats-left">
+                <!--    <h2>What we can do for you</h2> -->
+                <h1>The Boats</h1>
+                <p>Here's a couple concept images to give you an idea of the
+                    direction we're headed.</p>
+                <p>The boats will be rotomolded hulls with injection molded trim
+                    panels for durability and easy maintainence.</p>
+            </div>
+
+            <div class="the-boats-right">
+                <div class="row">
+                    <div class="thumb">
+                        <img src="assets/images/swanKraft-02.jpg" alt="swan dinghy">
+                    </div>
+                    <div class="thumb">
+                        <img src="assets/images/swan-dinghy.jpg" alt="swan dinghy">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+<!--
+	<section class="process">
+		<div class="row">
+			<h1>The Plan</h1>
+		</div>
+		<div class="row">
+			<div class="process-content">
+				<div class="progress-bar">
+					<div class="c1"></div>
+					<div class="c2"></div>
+					<div class="c3"></div>
+				</div>
+				<div class="row">
+					<div class="box1">
+						<h2>Ideation</h2>
+						<p>
+							Create multiple drawings and models.<br> 
+                            Present drawings and models to prospective clients.<br> 
+                            Adapt drawings and models based on client feedback.<br> 
+                            Select one initial model to move forward.
+						</p>
+					</div>
+					<div class="box2">
+						<h2>Prototype</h2>
+						<p>
+							Assemble a complete prototype.<br> 
+                            Test prototype under real world conditions.<br> 
+                            Present prototype to clients.<br>
+							Adjust prototype based on tests and client feedback.<br>
+							Final prototype.
+						</p>
+					</div>
+					<div class="box3">
+						<h2>Production</h2>
+						<p>
+							Use prototype to create a mold.<br> 
+                            Develop supply chain.<br>
+							Execute marketing strategy.<br> 
+                            Begin production.
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+-->
+
+	<!-- Contact -->
+
+	<section>
+	<!--
+		-->
+		<div class="cta">
+			<h1>Contact Us</h1>
+			<p>If these boats are something you could see yourself owning,
+				please let us know.</p>
+            <p>Also, please tell me a little about yourself. Sail or power? Live aboard or weekend? Dog or cat? Pineapple on a pizza? That sort of thing.</p>
+			<p>I will never sell your information. That's not how things are
+				done around here.</p>
+			<a href="contact-form.html" class="button">Get Updates</a>
+		</div
+
+	</section>
+
+	<!-- End Contact -->
+
+
+	<!-- Footer -->
+
+    <footer>
+		<p>© =LJHoliday= 2024</p>
+    </footer>
+
+
+<script src="https://unpkg.com/boxicons@latest/dist/boxicons.js"></script>
+    <script src="app.js"></script>	<!-- CTA -->
+
+
+
+
+</body>
+</html>
+
+
+style.css:
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+/* Base Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /* So I can see all the boxes 
+    border: 1px solid black;
+    */
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.center {
+	margin: auto;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 400;
+    /* 1.6*10 = 16px */
+    font-size: 1.6rem;
+    color: #faf5ee;
+}
+
+h1,
+h2,
+p {
+
+    margin: 1.6rem 0;
+}
+
+h1 {
+    font-weight: 800;
+    font-size: 3rem;
+}
+
+h2 {
+    font-weight: 800;
+    font-size: 2.4rem;
+}
+
+p {
+    font-weight: 400;
+    font-size: 1.8rem;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    align-items: center;
+    margin: auto;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.button{
+
+    background-color: #006699;
+    color: #fff;
+    padding: 8px 16px;
+    display: inline-block;
+    margin: 2rem 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+/* Media Queries */
+
+@media only screen and (max-width:768px) {
+
+    .row{
+        flex-direction: column;
+    }
+
+} /* ends media quieries */	
+
+
+/* End Base Styling */
+/* Header Section */
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3)), url('https://swankraft.com/assets/images/swan-dinghy.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #faf5ee;
+}
+
+/* rename to logo */
+.logo {
+	width: 100px;
+}
+
+nav {
+    padding: 2% 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav box-icon {
+    display: none;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-left: 2.5rem;
+}
+
+nav ul li a:hover {
+    color: #006699;
+    transition: .5s ease-in-out;
+}
+
+/* Media Queries */
+
+@media only screen and (max-width:768px) {
+	
+	logo {
+		width: 100px;
+		left: 4px;
+	}
+
+	    nav {
+        position: relative;
+    }
+
+    nav box-icon {
+        display: block;
+        position: absolute;
+        top: 18px;
+        right: 32px;
+    }
+
+    nav ul {
+        background: #faf5ee;
+        display: none;
+    }
+
+    .showmenu {
+        display: block;
+        z-index: 99;
+    }
+
+    nav ul li {
+        display: block;
+        padding: 2% 0;
+    }
+
+    nav ul li a {
+        color: #222;
+    }
+
+} /* end media quieries for menu/nav */	
+/* End Header Section */
+/* Hero Content */
+
+.header-content {
+    width: 50%;
+    position: relative;
+    left: 4%;
+}
+
+/* Media Queries */
+
+@media only screen and (max-width:768px) {
+/* Header Content */
+    .header-content{
+        width: 100%;
+        top:8%;
+        left:0;
+        text-align: center;
+        padding:0 8px;
+    }
+	
+} /* end media quieries */	
+/* End Header Content */
+/* The Boats Section  */
+
+.the-boats {
+    background-color: #016699;
+    color: white;
+}
+
+/*
+.the-boats .row {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    align-items: center;
+    margin: auto;
+}
+
+.the-boats-left {
+    flex-basis: 30%;
+}
+
+.the-boats-right {
+    flex-basis: 70%;
+}
+*/
+
+
+.the-boats-right .row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.thumb {
+	margin: 0rem 1rem;
+}
+
+.the-boats img {
+	width: 100%;
+	height: auto;
+	margin: 3rem 2rem;
+	border-radius: 1rem;
+}
+/*
+
+.the-boats-right .thumb {
+	width: 100%;
+}
+
+*/
+
+/* Process Section */
+
+.process .row {
+    justify-content: space-between;
+}
+
+.process-content {
+    margin-top: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 2px;
+    background-color: #222;
+    margin: auto;
+    position: relative;
+}
+
+.progress-bar .c1,
+.progress-bar .c2,
+.progress-bar .c3 {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: #222;
+    position: absolute;
+}
+
+.progress-bar .c1 {
+    top: -8px;
+    left: 50px;
+}
+
+.progress-bar .c2 {
+    top: -8px;
+    left: 50%;
+}
+
+.progress-bar .c3 {
+    top: -8px;
+    right: 50px;
+}
+
+.box1,
+.box2,
+.box3 {
+    padding: .8rem;
+    width: 30%;
+    /*
+    */
+}
+/*
+*/
+/*
+This is how I solved the alignment issue of the process boxes
+*/
+.process .row {
+	align-items: flex-start;
+}
+
+.process .box1 {
+    text-align: left;
+}
+
+.process .box2 {
+    text-align: center;
+}
+
+.process .box3 {
+    text-align: right;
+}
+
+.process-content h2 {
+    color: #006699;
+}
+
+.process-content .row {
+	color: black;
+}
+
+@media only screen and (max-width:768px) {
+  .progress-bar{
+        display: none;
+    }
+    .process-content{
+        margin-top: 20px;
+    }
+    .process .box1,
+    .process .box2,
+    .process .box3{
+        text-align: center;
+        padding: 0;
+    }
+
+
+}
+/* End Process Section */
+
+.cta	{
+	width: 80%;
+	margin: 0 0 0 5%;
+}
+
+@media only screen and (max-width:768px) {
+
+.cta    {
+	width: 80%;
+    margin:1.2rem auto;
+	
+	/*
+	*/
+}	
+
+}
+/* Footer */
+
+footer {
+    height: 80px;
+    background-color: #006699;
+    color: #fff;
+    line-height: 80px;
+    text-align: center;
+}
+
+/* Contact Form */
+
+.contact    {
+    padding: 20px;
+}
+
+form {
+    margin: 1.2rem 0;
+}
+
+input {
+    font-size: 1.8rem;
+}
+
+input[type=text],
+input[type=email] {
+    width: 50%;
+    padding: 12px 20px;
+    margin: .2rem 0;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+}
+
+input[type=submit] {
+    width: 50%;
+    background-color: #006699;
+    color: #fff;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+input::placeholder,
+textarea::placeholder {
+    font-size: 1.8rem;
+    color: #aaa; /* gray text in form fields */
+}
+
+.contact-us h1  {
+	text-align: center;
+    margin: 0;
+}
+
+.contact form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact form input {
+    width: 50%;
+}
+
+.contact textarea {
+    width: 50%;
+    height: 150px;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+    font-size: 1.8rem;
+    resize: none;
+    color: #000;
+    margin: 1.2rem 0;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* Media Queries */
+
+/*
+*/
+@media only screen and (max-width:768px) {
+
+
+.contact form input {
+    width: 90%;
+}
+
+.contact textarea {
+    width: 90%;
+}
+}
+
+/* End Contact Form */
+
+contact_form.html
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PLK72VD4');</script>
+<!-- End Google Tag Manager -->
+
+<!--  Tweeter Stuff -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:creator" content="@lonnholiday" />
+<meta name="twitter:site" content="@lonnholiday" />
+<meta name="twitter:domain" content="swankraft.com" />
+<meta name="twitter:title"
+	content="Introducing the SwanKraft Swan Tender: Elegance Meets Performance" />
+<meta name="twitter:description"
+	content="Experience the beauty and grace of the SwanKraft Yacht Tender. This unique, swan-shaped boat combines classic design with modern functionality, perfect for exploring calm waters in style. Learn more at https://swankraft.com" />
+<meta name="twitter:image"
+	content="https://swankraft.com/assets/images/swan-dinghy.jpg" />
+<meta name="twitter:image:width" content="1024" />
+<meta name="twitter:image:height" content="1024" />
+<meta name="twitter:image:type" content="image/jpeg" />
+
+<!-- Facebook Stuff -->
+<meta property="og:title"
+	content="Introducing the SwanKraft Yacht Tender: Elegance Meets Performance" />
+<meta property="og:image"
+	content="https://swankraft.com/assets/images/swan-dinghy.jpg" />
+<meta property="og:url" content="https://swankraft.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:description"
+	content="Experience the beauty and grace of the SwanKraft Yacht Tender. This unique, swan-shaped boat combines classic design with modern functionality, perfect for exploring calm waters in style. Learn more at https://swankraft.com" />
+<meta property="fb:app_id" content="1331315044206071" />
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>SwanKraft</title>
+
+</head>
+
+<body>
+
+	<!-- Google Tag Manager (noscript) -->
+	<noscript>
+		<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PLK72VD4"
+			height="0" width="0" style="display: none; visibility: hidden"></iframe>
+	</noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+<!-- Logo -->
+	<header>
+		<nav>
+			<div class="logo">
+				<a href="https://swankraft.com"><img
+					src="assets/images/logo.png"></a>
+			</div>
+
+<!-- EndLogo -->
+<!-- Menu -->
+			<ul>
+				<li><a href="">Home</a></li>
+
+				<li><a href="contact-form.html">Contact</a></li>
+			</ul>
+			<box-icon name='menu' color="#faf5ee" size="lg" id="menu"></box-icon>
+		</nav>
+<!-- End Menu -->
+
+
+
+
+		<!-- Contact -->
+
+		<section class="contact">
+				<div class="contact-us">
+					<h1>Contact Us</h1>
+				</div>
+			<div class="contact-form">
+
+				<div class="row">
+
+					<form action="mail.php" method="POST">
+
+						<input type="email" name="email" id="email" placeholder="Enter your email"> 
+						<input type="text" name="name" id="name" placeholder="Enter your name"> 
+						<input type="text" name="subject" id="subject" placeholder="Subject">
+						<textarea name="message" placeholder="Enter your message"></textarea>
+						<input type="submit" value="Send" class="button">
+
+					</form>
+
+				</div>
+			</div>
+		</section>
+	</header>
+
+	<!-- End Contact -->
+
+
+	<!-- Footer -->
+
+	<footer>
+		<p>© =LJHoliday= 2024</p>
+
+	</footer>
+
+	<!-- End Footer -->
+	<!-- Scripts -->
+
+	<!-- Get rid of this if I don't use any of these icons. -->
+	<script src="https://unpkg.com/boxicons@latest/dist/boxicons.js"></script>
+
+	<script src="app.js"></script>
+
+	<!-- End Scripts -->
+
+</body>
+</html>
+
+mail.php:
+
+<?php
+
+$name = $_POST['name'];
+$email = $_POST['email'];
+$subject = $_POST['subject'];
+$message = $_POST['message'];
+$subject2 = "swankraft";
+
+$mailheader = "From:".$name."<".$email.">\r\n";
+
+$recipient = "lonn@ljholiday.com";
+
+mail($recipient, $subject, $message, $mailheader) or die("Error!");
+
+header('Location: thankYou.html');
+exit();
+?>

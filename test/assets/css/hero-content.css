@@ -1,0 +1,23 @@
+/* Hero Content */
+
+.hero-content {
+    width: 50%;
+    position: relative;
+    top: 2%;
+    left: 4%;
+}
+/* End Header Content */
+
+/* Media Queries */
+
+@media only screen and (max-width:768px) {
+/* hero content */
+    .hero-content{
+        width: 100%;
+        top:8%;
+        left:0;
+        text-align: center;
+        padding:0 8px;
+    }
+	
+}
